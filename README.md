@@ -15,7 +15,7 @@ except as permitted by applicable law or written agreement.
 
 # Locke Prime
 
-_Older edition. Private details have been removed from this revision._
+[Release guide and comparison](RELEASE.md) · [Share feedback](https://github.com/Locke-Development/Locke_Prime/discussions)
 
 **Litigation & matter management · Product overview**
 
@@ -36,6 +36,10 @@ A supplier says it delivered notice on time. The contract, an email, and a deliv
 ### Matter access and review controls
 
 Firm and matter permissions determine which documents a user can retrieve. Ask Locke returns excerpts for review and can propose tasks, notes, or deadlines. The user confirms a proposed change before the system writes it to the matter record.
+
+## What an administrator can evaluate
+
+Use the [AI review controls](https://lockeprime.com/ai) to inspect excerpts, model attribution and timestamps. Ask how a person confirms a proposed task before it enters the official record. Check matter permissions, review history and estimated AI usage. Compare estimates with your budget. [Plans](https://lockeprime.com/pricing) list multi-seat Boardroom and document memory on Professional and Enterprise. The [Locke Records overview](https://www.lockeprime.com/product/contracts) lists Records Analysis on Starter and Professional and the full repository and playbook on Enterprise. Pricing is discussed during consultation. Verify the features available to your firm before relying on a particular workflow.
 
 ## Software comparison
 
@@ -93,4 +97,21 @@ _These comparisons describe vendor documentation and illustrate what to evaluate
 
 ## Product documentation
 
+- [Plan capabilities](https://lockeprime.com/pricing)
+- [Locke Records](https://lockeprime.com/product/contracts)
+- [AI review options](https://lockeprime.com/ai)
+- [Ask Locke](https://github.com/Locke-Development/Locke_Prime/blob/main/ASK-LOCKE.md)
+- [Evaluation checklist](https://github.com/Locke-Development/Locke_Prime/blob/main/FEATURE-MATRIX.md)
+- [Review methodology](https://github.com/Locke-Development/Locke_Prime/blob/main/METHODOLOGY.md)
+- [Plan guide](https://github.com/Locke-Development/Locke_Prime/blob/main/RELEASE-MARKERS.md)
+- [Portfolio brochure](https://github.com/Locke-Development/Locke_Prime/blob/main/BROCHURE.md)
+
+This showcase covers the customer workflow. The application is proprietary.
+
+These examples illustrate product workflows. They do not provide legal advice.
+
 [Locke Development](https://lockedevelopment.com/) · [Business inquiries on LinkedIn](https://www.linkedin.com/in/randy-v-27b238178/)
+
+## Help improve Locke Prime
+
+**Which missing piece of proof should stand out first when you open a hearing packet?** [Share your suggestion in Discussions](https://github.com/Locke-Development/Locke_Prime/discussions) or [report a problem](https://github.com/Locke-Development/Locke_Prime/issues). Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.
